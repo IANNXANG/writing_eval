@@ -1,0 +1,1 @@
+pip install openai tqdm jsonlines pandas requests openpyxl
